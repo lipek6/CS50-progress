@@ -1,0 +1,18 @@
+{
+    "gitdoc.enabled": true,
+    "files.associations": {
+        "cs50.h": "c",
+        "stdlib.h": "c",
+        "ctype.h": "c",
+        "limits": "c",
+        "stdio.h": "c",
+        "string.h": "c",
+        "stdint.h": "c",
+        "math.h": "c",
+        "array": "c",
+        "string": "c",
+        "string_view": "c",
+        "cstdlib": "c",
+        "getopt.h": "c"
+    }
+}

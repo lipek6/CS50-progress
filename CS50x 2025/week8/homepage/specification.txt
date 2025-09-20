@@ -1,0 +1,22 @@
+10 Used HTML tags:
+<meta>
+<link>
+<script>
+<nav>
+<div>
+<a>
+<button>
+<span>
+<video>
+<img>
+
+5 Used CSS roperties:
+visibility: hidden;
+height: 60px;
+width: 60px;
+left: 500px;
+cursor: pointer;
+
+
+I used JavaScript primarily to make my web site animations being correctly timend and to create a innerHTML insertion at the about me.
+The CSS was used primarily to create a navegation bar that connects my HTML pages.

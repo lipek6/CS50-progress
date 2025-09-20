@@ -1,0 +1,25 @@
+sort1 uses: Bubble sort
+
+How do you know?: I know that sort1 uses bubble sort because it's time is realy fast when the input is already sorted, but when
+                  that is not the case, it's the slowest program of the three. The fact that it gives an output much faster
+                  when it's already sorted is key to say that it uses a bubble sort, because the only classification method of
+                  the three which has different orders, from the big O to the big OMEGA, is the bubble sort.
+
+sort2 uses: Merge sort
+
+How do you know?: I know that sort2 uses merge sort because independent if the input is random, sorted or inverted, it takes
+                  about the same amount of time to sort it, but only knowing that it could be a merge or a selection sort.
+                  So to specify that sort2 is a merge sort and not a selection sort, I noticed that sort2 is the fastest of the
+                  programs, doing everything under a minute, making me conclude that sort2 is, in fact, using a merge sort.
+
+sort3 uses: Selection sort
+
+How do you know?: I know that sort3 uses selection sort because it also has really close times to sort the input independent of
+                  how organized it's, so big O and big OMEGA are the same, like in a merge sort. Also, it's always slower than sort2,
+                  so it definitely isn't a merge sort, with that said it's possible to conclude that this is a selection sort (also,
+                  it's time to sort an inverted input is considerably bigger than sorted and random, indicating that it tries to find
+                  the smallest number and put it at the start of the output, and if the input is inverted, i am pretty sure it means
+                  more work to this algorithm).
+
+note: English is my second language, so sorry for some grammatical errors, I didn't want to use google translate.
+

@@ -1,0 +1,35 @@
+.my-body{
+    background-color: #2f3b33;
+    color: #ffffff;
+    text-align: center;
+}
+
+.navbar{
+    background-color: #4f5c55;
+    font-family: "Garamond";
+    font-weight: bolder;
+    font-size: 150%;
+}
+.navbar-brand{
+    border-style: inset;
+    border-color: #6e7c7b;
+}
+
+#onlytext{
+    display: grid;
+    font-family: "Garamond";
+    font-size: xxx-large;
+}
+
+#language_animation{
+    display: block;
+    height: 30px;
+    width:  30px;
+}
+
+footer{
+    text-align: left;
+    font-weight: bolder;
+    font-family: "Garamond";
+    font-size: large;
+}

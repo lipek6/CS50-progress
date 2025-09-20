@@ -1,0 +1,48 @@
+{% extends "layout.html" %}
+
+{% block title %} home {% endblock %}
+
+{% block main %}
+    <main class="container py-5 text-center">
+        <table class="table table-striped">
+            <thead>
+                <tr>
+                    <th class="text-start">Symbol</th>
+                    <th class="text-end">Shares</th>
+                    <th class="text-end">Price</th>
+                    <th class="text-end">TOTAL</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% if stocks and prices %}
+                    {% for stock in stocks %}
+                        <tr>
+                            <td class="text-start">{{stock.symbol}}</td>
+                            <td class="text-end">{{stock.shares}}</td>
+                            <td class="text-end">{{prices[loop.index0] | usd}}</td>
+                            {% if prices[loop.index0] and stock.shares%}
+                                <td class="text-end">{{ (prices[loop.index0] * stock.shares) | usd }}</td>
+                            {% endif %}
+                        </tr>
+                    {% endfor %}
+                {% endif %}
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td class="border-0 fw-bold text-end" colspan="3">Cash</td>
+                    {% if cash %}
+                        <td class="border-0 text-end">{{cash | usd }}</td>
+                    {% else %}
+                        <td class="border-0 text-end">{{10000 | usd }}</td>
+                    {% endif %}
+                </tr>
+                <tr>
+                    <td class="border-0 fw-bold text-end" colspan="3">TOTAL</td>
+                    {% if total and cash %}
+                        <td class="border-0 w-bold text-end">{{ (total + cash) | usd}}</td>
+                    {% endif%}
+                </tr>
+            </tfoot>
+        </table>
+    </main>
+{% endblock %}

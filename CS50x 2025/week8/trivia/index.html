@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+    <head>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap" rel="stylesheet">
+        <link href="styles.css" rel="stylesheet">
+        <title>Trivia!</title>
+        <script>
+            // TODO: Add code to check answers to questions
+            document.addEventListener('DOMContentLoaded', function() {
+
+                //When correct answer is clicked, turn it green and say it's incorrect
+                let corrects = document.querySelectorAll('.correct');
+                for (let i = 0; i < corrects.length; i++) {
+                    corrects[i].addEventListener('click', function() {
+                        corrects[i].style.backgroundColor = 'green';
+                        if (corrects[i].classList.contains('question1')) {
+                            document.querySelector('#feedback1').innerHTML = 'Correct!';
+                        } else if (corrects[i].classList.contains('question2')) {
+                            document.querySelector('#feedback2').innerHTML = 'Correct!';
+                        }
+                    })
+                }
+
+                //When incorrect answer is clicked, turn it red and say it's incorrect
+                let incorrects = document.querySelectorAll('.incorrect');
+                for (let i = 0; i < incorrects.length; i++) {
+                    incorrects[i].addEventListener('click', function() {
+                        incorrects[i].style.backgroundColor = 'red';
+                        if (incorrects[i].classList.contains('question1')) {
+                            document.querySelector('#feedback1').innerHTML = 'Incorrect :(';
+                        } else if (incorrects[i].classList.contains('question2')) {
+                            document.querySelector('#feedback2').innerHTML = 'Incorrect :(';
+                        }
+                    })
+                }
+
+                let answer = document.querySelector('#answer');
+                let check = document.querySelector('#check');
+                check.addEventListener('click', function() {
+
+                    //Check if the answer is correct or incorrect
+                    if (answer.value == 'David') {
+                        answer.style.backgroundColor = 'green';
+                        document.querySelector("#feedback3").innerHTML = 'Correct!';
+                    } else {
+                        answer.style.backgroundColor = 'red';
+                        document.querySelector("#feedback3").innerHTML = 'Incorrect :(';
+                    }
+                })
+            })
+        </script>
+    </head>
+
+    <body>
+        <div class="header">
+            <h1>Trivia!</h1>
+        </div>
+
+        <div class="container">
+            <div class="section">
+                <h2>Part 1: Multiple Choice </h2>
+                <hr>
+                <!-- TODO: Add multiple choice question here -->
+                <h3>What html stands for?</h3>
+
+                <button class='correct question1'>Hyper Text Markup Language</button>
+                <button class='incorrect question1'>Hyperlinks and Text Markup Language</button>
+                <button class='incorrect question1'>Home Tool Markup Language</button>
+                <button class='incorrect question1'>Hello Tech Man Leader</button>
+                <p id="feedback1"></p>
+                <hr>
+
+                <h3>Which of these languages ​​is commonly used to manage the style of a web page?</h3>
+                <button class='incorrect question2'>C</button>
+                <button class='incorrect question2'>Scratch</button>
+                <button class='correct question2'>CSS</button>
+                <button class='incorrect question2'>Python</button>
+                <button class='incorrect question2'>SQL</button>
+                <p id="feedback2"></p>
+
+            </div>
+
+            <div class="section">
+                <h2>Part 2: Free Response</h2>
+                <hr>
+                <!-- TODO: Add free response question here -->
+                <h3>Who is the actual professor of the CS50x lectures?(only the first name)</h3>
+                <input type='text' id='answer' name='answer' placeholder='Your answer'>
+                <button id='check'>Submit</button>
+                <p id='feedback3'></p>
+            </div>
+        </div>
+    </body>
+
+</html>

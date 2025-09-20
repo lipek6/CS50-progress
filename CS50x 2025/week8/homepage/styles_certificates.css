@@ -1,0 +1,181 @@
+.my-body{
+    background-color: #2f3b33;
+    color: #ffffff;
+    text-align: center;
+}
+
+#ufpe{
+    color: #4f5c55;
+    text-decoration: underline;
+    text-weight: under;
+    cursor: pointer;
+}
+
+.navbar{
+    background-color: #4f5c55;
+    font-family: "Garamond";
+    font-weight: bolder;
+    font-size: 150%;
+}
+.navbar-brand{
+    border-style: inset;
+    border-color: #6e7c7b;
+}
+
+.introtext{
+    visibility: hidden;
+    text-align: start;
+    font-family: "Garamond";
+    font-size: large;
+}
+hr.rounded {
+    visibility: hidden;
+    border-top: 5px solid #bbb;
+    border-radius: 5px;
+  }
+
+#mypic{
+    display: block;
+    margin: 2cm;
+    border-radius: 20%;
+    height: 200px;
+    width: 200px;
+    border-style: solid;
+    border-color: #8b9a8e;
+}
+#techpics{
+    visibility: hidden;
+    position: absolute;
+    right: 150px;
+    top: 400px;
+    display: block;
+    margin: 1cm;
+    height: 200px;
+    width: 500px;
+}
+
+#who{
+    font-weight: bolder;
+    font-size: xxx-large;
+}
+.contactpics{
+    display: block;
+    margin: 2cm;
+    border-radius: 50%;
+    height: 50px;
+    width: 50px;
+    position: relative;
+    bottom: 85px;
+}
+#linkedinpic{
+    visibility: hidden;
+    left: 800px;
+}
+
+#gitpic{
+    visibility: hidden;
+    left: 700px;
+}
+
+#emailpic{
+    visibility: hidden;
+    left: 600px;
+    cursor: pointer;
+}
+
+#phonepic{
+    visibility: hidden;
+    height: 60px;
+    width: 60px;
+    left: 500px;
+    cursor: pointer;
+}
+
+#phonenumber{
+    font-weight: bolder;
+    font-family: "Garamond";
+    visibility: hidden;
+    position: relative;
+    bottom: 250px;
+    left: 560px;
+}
+#email{
+    font-weight: bolder;
+    font-family: "Garamond";
+    visibility: hidden;
+    position: relative;
+    bottom: 270px;
+    left: 450px;
+}
+
+.initial_disclaimer{
+    text-align: start;
+    font-family: "Garamond";
+    font-size: x-large;
+    position: relative;
+}
+#initial_disclaimer_l1{
+    visibility: hidden;
+}
+#initial_disclaimer_l2{
+    visibility: hidden;
+}
+
+.modded_typewriter{
+    overflow: hidden;
+    white-space: nowrap;
+    margin: 0 left;
+    letter-spacing: .15em;
+    animation:
+    typing 1s steps(100, end), .50s step-end 3;
+}
+
+.typewriter{
+    overflow: hidden;
+    white-space: nowrap;
+    margin: 0 left;
+    letter-spacing: .15em;
+    animation:
+    typing 1s steps(70, end), .50s step-end 3;
+}
+
+/* The typing effect */
+@keyframes typing {
+    from { width: 0 }
+    to { width: 100% }
+}
+
+
+.sidebyside{
+    display: flex;
+    align-items: center;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+#stackplease{
+    display: grid;
+}
+
+.introduction_animation{
+    position: relative;
+    animation-name: introduction_animation;
+    animation-duration: 3s;
+}
+
+@keyframes introduction_animation{
+0%   {left:2500px; top:0px;}
+100% {left:0px; top:0px;}
+}
+
+#language_animation{
+    display: block;
+    height: 30px;
+    width:  30px;
+}
+
+footer{
+    text-align: left;
+    font-weight: bolder;
+    font-family: "Garamond";
+    font-size: large;
+}

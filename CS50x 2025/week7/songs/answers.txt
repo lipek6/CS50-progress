@@ -1,0 +1,20 @@
+Considering that songs.db contains the top 100 songs of one listener from 2018, I could characterize his audio aura
+by finding the average values of energy, valence and danceability of all his top 100 songs using code like:
+
+"from cs50 import SQL
+
+db = SQL("sqlite:///songs.db")
+
+row = db.execute("SELECT AVG(energy), AVG(valence), AVG(danceability) FROM songs;")
+energy = row[0]["AVG(energy)"]
+valence = row[0]["AVG(valence)"]
+danceability = row[0]["AVG(danceability)"]
+
+result = (energy + valence + danceability) / 3
+
+print(result)"
+
+It might not be very representative of the listener because, at the end of the day, it's just an average value, it is not
+giving more weight to the songs at more superiors locations of the list. Like, the 1° song of the top 100 has the same weight
+into the average calculation as the 100° song and that could cause an imprecision on the representation of the listener, so a
+possible solution could be, instead of finding averages, I could find weighted averages for the energy, valence and the danceability.
